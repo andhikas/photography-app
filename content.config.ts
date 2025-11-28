@@ -126,6 +126,23 @@ export default defineContentConfig({
         content: z.object({}),
         images: z.array(createImageSchema())
       })
+    }),
+    photographers: defineCollection({
+      type: 'data',
+      source: 'photographers/*.yml',
+      schema: z.object({
+        title: z.string().nonempty(),
+        description: z.string().nonempty(),
+        location: z.string().nonempty(),
+        image: z.string().nonempty().editor({ input: 'media' }),
+        tags: z.array(z.string()),
+        packages: z.array(z.object({
+          name: z.string(),
+          price: z.number(),
+          deliverables: z.array(z.string())
+        })),
+        portfolio: z.array(createImageSchema())
+      })
     })
   }
 })

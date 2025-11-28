@@ -5,9 +5,9 @@ export const navLinks: NavigationMenuItem[] = [{
   icon: 'i-lucide-home',
   to: '/'
 }, {
-  label: 'Projects',
-  icon: 'i-lucide-folder',
-  to: '/projects'
+  label: 'Discover',
+  icon: 'i-lucide-search',
+  to: '/discover'
 }, {
   label: 'Blog',
   icon: 'i-lucide-file-text',

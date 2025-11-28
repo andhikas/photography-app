@@ -1,0 +1,22 @@
+title: 'John Smith'
+description: 'Event and product photography specialist.'
+location: 'New York, NY'
+image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+tags: ['Event', 'Product']
+packages:
+  - name: 'Product Shoot'
+    price: 1000
+    deliverables:
+      - '50 product photos'
+      - 'White background editing'
+  - name: 'Full Day Event'
+    price: 2500
+    deliverables:
+      - '8 hours of coverage'
+      - '500+ event photos'
+      - 'Online gallery'
+portfolio:
+  - src: 'https://images.unsplash.com/photo-1572561301822-099583b38c22?q=80&w=1744&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+    alt: 'Product photo 1'
+  - src: 'https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+    alt: 'Product photo 2'

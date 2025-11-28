@@ -1,0 +1,24 @@
+title: 'Jane Doe'
+description: 'Specializing in wedding and portrait photography.'
+location: 'Boston, MA'
+image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1587&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+tags: ['Wedding', 'Portrait']
+packages:
+  - name: 'Basic Wedding Package'
+    price: 1500
+    deliverables:
+      - '4 hours of coverage'
+      - '200 edited photos'
+      - 'Online gallery'
+  - name: 'Premium Wedding Package'
+    price: 3000
+    deliverables:
+      - '8 hours of coverage'
+      - '400 edited photos'
+      - 'Online gallery'
+      - 'Photo album'
+portfolio:
+  - src: 'https://images.unsplash.com/photo-1519225421980-715cb02cf5d7?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+    alt: 'Wedding photo 1'
+  - src: 'https://images.unsplash.com/photo-1515934751635-481eff144a61?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'
+    alt: 'Wedding photo 2'

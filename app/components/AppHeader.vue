@@ -19,7 +19,11 @@ defineProps<{
       }"
     >
       <template #list-trailing>
-        <ColorModeButton />
+        <div class="flex items-center gap-1">
+          <UButton to="/login" label="Login" color="neutral" variant="ghost" size="sm" />
+          <UButton to="/register" label="Register" color="primary" variant="ghost" size="sm" />
+          <ColorModeButton />
+        </div>
       </template>
     </UNavigationMenu>
   </div>
