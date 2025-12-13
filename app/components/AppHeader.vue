@@ -1,9 +1,23 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from '@nuxt/ui'
+import { useAuth } from '~/composables/useAuth';
 
 defineProps<{
   links: NavigationMenuItem[]
 }>()
+
+const auth = useAuth()
+
+// Initialize auth on mount (client-side only)
+onMounted(() => {
+  auth.initAuth()
+})
+
+// Compute dashboard URL based on role
+const dashboardUrl = computed(() => {
+  if (!auth.isAuthenticated.value) return '/login'
+  return auth.isPhotographer.value ? '/dashboard/photographer' : '/dashboard/client'
+})
 </script>
 
 <template>
@@ -20,8 +34,30 @@ defineProps<{
     >
       <template #list-trailing>
         <div class="flex items-center gap-1">
-          <UButton to="/login" label="Login" color="neutral" variant="ghost" size="sm" />
-          <UButton to="/register" label="Register" color="primary" variant="ghost" size="sm" />
+          <!-- Show login/register when not authenticated -->
+          <template v-if="!auth.isAuthenticated.value">
+            <UButton to="/login" label="Login" color="neutral" variant="ghost" size="sm" />
+            <UButton to="/register" label="Register" color="primary" variant="ghost" size="sm" />
+          </template>
+
+          <!-- Show dashboard/logout when authenticated -->
+          <template v-else>
+            <UButton
+              :to="dashboardUrl"
+              :label="auth.isPhotographer.value ? 'Dashboard' : 'My Bookings'"
+              color="primary"
+              variant="ghost"
+              size="sm"
+            />
+            <UButton
+              label="Logout"
+              color="neutral"
+              variant="ghost"
+              size="sm"
+              @click="auth.logout()"
+            />
+          </template>
+
           <ColorModeButton />
         </div>
       </template>
